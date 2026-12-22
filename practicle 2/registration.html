@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <style>
+    body {
+      font-family: Verdana, sans-serif;
+      max-width: 560px;
+      margin: 0 auto;
+      padding: 24px;
+      background: #f2f7f6;
+      color: #16302c;
+    }
+    h1, h2 { color: #0f6b5c; }
+    label { display: block; margin-top: 14px; }
+    input[type="text"], input[type="email"], input[type="tel"],
+    input[type="date"], select {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 8px;
+      margin-top: 4px;
+      font: inherit;
+    }
+    fieldset { margin-top: 14px; }
+    fieldset label { display: inline-block; margin: 0 14px 0 0; }
+    button {
+      margin-top: 18px;
+      padding: 10px 24px;
+      font: inherit;
+      background: #0f6b5c;
+      color: white;
+      border: 0;
+      cursor: pointer;
+    }
+    table { width: 100%; border-collapse: collapse; background: white; }
+    th, td { border: 1px solid #7a9b95; padding: 8px; text-align: left; }
+    th { background: #0f6b5c; color: white; }
+  </style>
+</head>
+<body>
+
+  <h1>Student Registration Form</h1>
+
+  <form action="#" method="get">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}"
+           title="Enter a 10-digit phone number" required>
+
+    <label for="dob">Date of Birth</label>
+    <input type="date" id="dob" name="dob" required>
+
+    <fieldset>
+      <legend>Gender</legend>
+      <label><input type="radio" name="gender" value="male" required> Male</label>
+      <label><input type="radio" name="gender" value="female"> Female</label>
+      <label><input type="radio" name="gender" value="other"> Other</label>
+    </fieldset>
+
+    <label for="course">Course</label>
+    <select id="course" name="course" required>
+      <option value="">Select a course</option>
+      <option value="bca">BCA</option>
+      <option value="btech">B.Tech</option>
+      <option value="bsc">B.Sc</option>
+      <option value="bcom">B.Com</option>
+    </select>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <h2>Student List</h2>
+  <table>
+    <tr>
+      <th>Name</th>
+      <th>Roll Number</th>
+      <th>Course</th>
+    </tr>
+    <tr>
+      <td>Aarav Sharma</td>
+      <td>101</td>
+      <td>BCA</td>
+    </tr>
+    <tr>
+      <td>Priya Verma</td>
+      <td>102</td>
+      <td>B.Tech</td>
+    </tr>
+    <tr>
+      <td>Rohan Sahu</td>
+      <td>103</td>
+      <td>B.Sc</td>
+    </tr>
+  </table>
+
+</body>
+</html>

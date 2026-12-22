@@ -1,0 +1,90 @@
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  font-family: Verdana, sans-serif;
+  line-height: 1.6;
+  background: #f2f7f6;
+  color: #16302c;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+  padding: 10px;
+  background: #0f4c42;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+nav a:hover {
+  background: #ffd166;
+  color: #16302c;
+}
+
+header {
+  text-align: center;
+  padding: 40px 16px;
+  background: #0f6b5c;
+  color: white;
+}
+
+header img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #ffd166;
+}
+
+button {
+  padding: 10px 24px;
+  font: inherit;
+  background: #ffd166;
+  color: #16302c;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+section {
+  max-width: 640px;
+  margin: 24px auto;
+  padding: 8px 24px 16px;
+  background: white;
+  border-left: 6px solid #0f6b5c;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+}
+
+.skills li {
+  padding: 6px 14px;
+  border: 2px solid #0f6b5c;
+  border-radius: 20px;
+}
+
+a {
+  color: #0f6b5c;
+}
